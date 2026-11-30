@@ -1,0 +1,48 @@
+name: CI
+
+enable-email-notifications: true
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+
+jobs:
+  build-and-test:
+    name: Typecheck, Build, Unit & Playwright E2E
+    runs-on: incus-lxc
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Show Node.js & npm versions
+        run: |
+          node --version
+          npm --version
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Typecheck server & client
+        run: npm run typecheck
+
+      - name: Build server & client
+        run: npm run build
+
+      - name: Run unit & integration tests
+        run: npm run test:unit
+
+      - name: Install Playwright Chromium & system deps
+        run: npx playwright install --with-deps chromium
+
+      - name: Run Playwright E2E & golden screenshot tests
+        run: npm run test:e2e
+
+      - name: Upload Playwright artifacts on failure
+        if: failure()
+        uses: actions/upload-artifact@v3
+        with:
+          name: playwright-test-results
+          path: test-results/
+          if-no-files-found: ignore

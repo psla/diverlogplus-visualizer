@@ -1,0 +1,224 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-01-15T12:00:00.000Z",
+  "dives": {
+    "7175_1001_20240405101500_1": {
+      "duid": "7175_1001_20240405101500_1",
+      "fileName": "7175_1001_20240405101500_1.zip",
+      "sha256": "2d4370019e9a90be85a314a2576e61e556be3f525c3b45a317ab55dbc9a16424",
+      "sizeBytes": 3703,
+      "backedUpAt": "2026-01-01T10:00:00.000Z",
+      "metadata": {
+        "duid": "7175_1001_20240405101500_1",
+        "location": "Coral Arch, Atoll Alpha",
+        "diveDateTime": "2024-04-05 10:15:00",
+        "summary": "[32% Nitrox] SI: 01:10, BT: 58 min MD: 12.79 M",
+        "dateTimeModified": "2024-04-05 11:45:00",
+        "iconName": "no_deco_icon.png",
+        "photoPaths": [
+          "synthetic-sig-1.svg"
+        ],
+        "flag": "0",
+        "diveId": "1"
+      }
+    },
+    "7175_1002_20240506121500_2": {
+      "duid": "7175_1002_20240506121500_2",
+      "fileName": "7175_1002_20240506121500_2.zip",
+      "sha256": "ecfba7e7bb848c3d4c8fab2001c31e0a5607217dae5b3c6e396bd9b7c20a6400",
+      "sizeBytes": 3634,
+      "backedUpAt": "2026-01-02T10:00:00.000Z",
+      "metadata": {
+        "duid": "7175_1002_20240506121500_2",
+        "location": "Kelp Canyon, Azure Bay",
+        "diveDateTime": "2024-05-06 12:15:00",
+        "summary": "[Air] SI: 02:23, BT: 61 min MD: 21.30 M",
+        "dateTimeModified": "2024-05-06 13:45:00",
+        "iconName": "no_deco_icon.png",
+        "photoPaths": [],
+        "flag": "0",
+        "diveId": "2"
+      }
+    },
+    "7175_1003_20240607141500_3": {
+      "duid": "7175_1003_20240607141500_3",
+      "fileName": "7175_1003_20240607141500_3.zip",
+      "sha256": "12ff95b71fcbcd37acaf6d192806f4a2d1019902f1903e918bfa0ef80cc4f375",
+      "sizeBytes": 3341,
+      "backedUpAt": "2026-01-03T10:00:00.000Z",
+      "metadata": {
+        "duid": "7175_1003_20240607141500_3",
+        "location": "Sunken Lighthouse, Meridian Reef",
+        "diveDateTime": "2024-06-07 14:15:00",
+        "summary": "[32% Nitrox] SI: 03:36, BT: 68 min MD: 9.33 M",
+        "dateTimeModified": "2024-06-07 15:45:00",
+        "iconName": "no_deco_icon.png",
+        "photoPaths": [],
+        "flag": "0",
+        "diveId": "3"
+      }
+    },
+    "7175_1001_20240708101500_1": {
+      "duid": "7175_1001_20240708101500_1",
+      "fileName": "7175_1001_20240708101500_1.zip",
+      "sha256": "bf843d6ccad79a24d3c86ca266a85e048de422431d9b88d309dcc269b0e645e2",
+      "sizeBytes": 3646,
+      "backedUpAt": "2026-01-04T10:00:00.000Z",
+      "metadata": {
+        "duid": "7175_1001_20240708101500_1",
+        "location": "Blue Shelf, Pelagic Cove",
+        "diveDateTime": "2024-07-08 10:15:00",
+        "summary": "[Air] SI: 04:49, BT: 62 min MD: 30.65 M",
+        "dateTimeModified": "2024-07-08 11:45:00",
+        "iconName": "no_deco_icon.png",
+        "photoPaths": [],
+        "flag": "0",
+        "diveId": "4"
+      }
+    },
+    "7175_1002_20240809121500_2": {
+      "duid": "7175_1002_20240809121500_2",
+      "fileName": "7175_1002_20240809121500_2.zip",
+      "sha256": "4cbfe9862f307f792232f10d7cd96a66f37716bd72ae4c693de0184d2171226f",
+      "sizeBytes": 3416,
+      "backedUpAt": "2026-01-05T10:00:00.000Z",
+      "metadata": {
+        "duid": "7175_1002_20240809121500_2",
+        "location": "Anchor Garden, Emerald Lagoon",
+        "diveDateTime": "2024-08-09 12:15:00",
+        "summary": "[32% Nitrox] SI: 01:17, BT: 60 min MD: 15.18 M",
+        "dateTimeModified": "2024-08-09 13:45:00",
+        "iconName": "no_deco_icon.png",
+        "photoPaths": [],
+        "flag": "0",
+        "diveId": "5"
+      }
+    },
+    "7175_1003_20240910141500_3": {
+      "duid": "7175_1003_20240910141500_3",
+      "fileName": "7175_1003_20240910141500_3.zip",
+      "sha256": "1851a3e6b3d7829ab4af79f9db9a48f15349f4c1165268001a16d1ad486b4b1a",
+      "sizeBytes": 3753,
+      "backedUpAt": "2026-01-06T10:00:00.000Z",
+      "metadata": {
+        "duid": "7175_1003_20240910141500_3",
+        "location": "Pinnacle Spire, Outer Atoll",
+        "diveDateTime": "2024-09-10 14:15:00",
+        "summary": "[30% Nitrox] SI: 02:30, BT: 62 min MD: 21.74 M",
+        "dateTimeModified": "2024-09-10 15:45:00",
+        "iconName": "no_deco_icon.png",
+        "photoPaths": [],
+        "flag": "0",
+        "diveId": "6"
+      }
+    },
+    "7175_1001_20241011101500_1": {
+      "duid": "7175_1001_20241011101500_1",
+      "fileName": "7175_1001_20241011101500_1.zip",
+      "sha256": "3bf0aa4f2e4aaff3d0cb7879acab65b13c01ea82229cc5dbe331398f9f15b096",
+      "sizeBytes": 3080,
+      "backedUpAt": "2026-01-07T10:00:00.000Z",
+      "metadata": {
+        "duid": "7175_1001_20241011101500_1",
+        "location": "Coral Arch, Atoll Alpha",
+        "diveDateTime": "2024-10-11 10:15:00",
+        "summary": "[32% Nitrox] SI: 03:43, BT: 47 min MD: 36.04 M",
+        "dateTimeModified": "2024-10-11 11:45:00",
+        "iconName": "no_deco_icon.png",
+        "photoPaths": [],
+        "flag": "0",
+        "diveId": "7"
+      }
+    },
+    "7175_1002_20241112121500_2": {
+      "duid": "7175_1002_20241112121500_2",
+      "fileName": "7175_1002_20241112121500_2.zip",
+      "sha256": "5fde5ecbe26c08ec888c2764f801faf93028f1125050cbe3c6db7923c7daf054",
+      "sizeBytes": 11427,
+      "backedUpAt": "2026-01-08T10:00:00.000Z",
+      "metadata": {
+        "duid": "7175_1002_20241112121500_2",
+        "location": "Kelp Canyon, Azure Bay",
+        "diveDateTime": "2024-11-12 12:15:00",
+        "summary": "[Air] SI: 04:11, BT: 57 min MD: 22.17 M",
+        "dateTimeModified": "2024-11-12 13:45:00",
+        "iconName": "no_deco_icon.png",
+        "photoPaths": [],
+        "flag": "0",
+        "diveId": "8"
+      }
+    },
+    "7175_1003_20241213141500_3": {
+      "duid": "7175_1003_20241213141500_3",
+      "fileName": "7175_1003_20241213141500_3.zip",
+      "sha256": "6e302ad49eec3f93e1370d592cdcfeb075bce4832a91d4ad366b23ed1c4dae1c",
+      "sizeBytes": 13625,
+      "backedUpAt": "2026-01-09T10:00:00.000Z",
+      "metadata": {
+        "duid": "7175_1003_20241213141500_3",
+        "location": "Sunken Lighthouse, Meridian Reef",
+        "diveDateTime": "2024-12-13 14:15:00",
+        "summary": "[32% Nitrox] SI: 01:24, BT: 66 min MD: 23.20 M",
+        "dateTimeModified": "2024-12-13 15:45:00",
+        "iconName": "no_deco_icon.png",
+        "photoPaths": [],
+        "flag": "0",
+        "diveId": "9"
+      }
+    },
+    "7175_1001_20250114101500_1": {
+      "duid": "7175_1001_20250114101500_1",
+      "fileName": "7175_1001_20250114101500_1.zip",
+      "sha256": "b2415c3ded8d596f10ca74831d242e3aa06b5d5a69ccdfb8a18216ed5be2d5d1",
+      "sizeBytes": 11697,
+      "backedUpAt": "2026-01-10T10:00:00.000Z",
+      "metadata": {
+        "duid": "7175_1001_20250114101500_1",
+        "location": "Blue Shelf, Pelagic Cove",
+        "diveDateTime": "2025-01-14 10:15:00",
+        "summary": "[Air] SI: 02:37, BT: 54 min MD: 23.02 M",
+        "dateTimeModified": "2025-01-14 11:45:00",
+        "iconName": "no_deco_icon.png",
+        "photoPaths": [],
+        "flag": "0",
+        "diveId": "10"
+      }
+    },
+    "7175_1002_20250215121500_2": {
+      "duid": "7175_1002_20250215121500_2",
+      "fileName": "7175_1002_20250215121500_2.zip",
+      "sha256": "efd88fa1c514592c5413a126d2ef5e6cb2c47c3e817fce06ac3ebedd71a5b8b6",
+      "sizeBytes": 10888,
+      "backedUpAt": "2026-01-11T10:00:00.000Z",
+      "metadata": {
+        "duid": "7175_1002_20250215121500_2",
+        "location": "Anchor Garden, Emerald Lagoon",
+        "diveDateTime": "2025-02-15 12:15:00",
+        "summary": "[32% Nitrox] SI: 03:50, BT: 48 min MD: 14.80 M",
+        "dateTimeModified": "2025-02-15 13:45:00",
+        "iconName": "no_deco_icon.png",
+        "photoPaths": [],
+        "flag": "0",
+        "diveId": "11"
+      }
+    },
+    "7175_1003_20250316141500_3": {
+      "duid": "7175_1003_20250316141500_3",
+      "fileName": "7175_1003_20250316141500_3.zip",
+      "sha256": "6ba95dd4895d8888fca69c0416f075d392278aaf446e36df93d3b87322e5541b",
+      "sizeBytes": 12024,
+      "backedUpAt": "2026-01-12T10:00:00.000Z",
+      "metadata": {
+        "duid": "7175_1003_20250316141500_3",
+        "location": "Pinnacle Spire, Outer Atoll",
+        "diveDateTime": "2025-03-16 14:15:00",
+        "summary": "[Air] SI: 04:18, BT: 54 min MD: 23.51 M",
+        "dateTimeModified": "2025-03-16 15:45:00",
+        "iconName": "no_deco_icon.png",
+        "photoPaths": [],
+        "flag": "0",
+        "diveId": "12"
+      }
+    }
+  }
+}

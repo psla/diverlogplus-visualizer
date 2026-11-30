@@ -1,0 +1,45 @@
+{
+  "name": "diverlogplus-visualizer",
+  "version": "0.1.0",
+  "description": "Self-hosted DiverLog+ dive log visualizer, ZXU analyzer, and incremental Wi-Fi sync & backup web app",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "scripts": {
+    "clean": "node -e \"import('node:fs').then(fs => fs.rmSync('dist', { recursive: true, force: true }))\"",
+    "typecheck:server": "tsc -p tsconfig.server.json --noEmit",
+    "typecheck:client": "tsc -p tsconfig.client.json --noEmit",
+    "typecheck": "npm run typecheck:server && npm run typecheck:client",
+    "build:server": "tsc -p tsconfig.server.json",
+    "build:client": "vite build",
+    "build": "npm run build:server && npm run build:client",
+    "dev:server": "npm run build:server && node dist/server/src/server/cli.js",
+    "dev:client": "vite",
+    "start": "node dist/server/src/server/cli.js",
+    "test:unit": "npm run build:server && node --test dist/server/tests/unit/*.test.js",
+    "test:e2e": "playwright test",
+    "test": "npm run test:unit && npm run build:client && npm run test:e2e",
+    "obfuscate": "npm run build:server && node dist/server/src/tools/obfuscateFixtures.js"
+  },
+  "dependencies": {
+    "adm-zip": "^0.6.1",
+    "bonjour-service": "^1.4.4",
+    "lucide-react": "^1.84.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.1",
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/adm-zip": "^0.6.0",
+    "@types/node": "^20.19.43",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.0"
+  }
+}
