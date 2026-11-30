@@ -60,6 +60,14 @@ To generate obfuscated fixtures from your own local backup directory:
 npm run obfuscate -- --in /path/to/your-dives --out /path/to/obfuscated-output --limit 12
 ```
 
+## Security Note
+
+This server has **no built-in authentication** and binds to `127.0.0.1` by default. It is designed for local use or on a trusted home LAN. If you set `HOST=0.0.0.0` or expose it outside your local network, place it behind an authenticated reverse proxy — endpoints such as `POST /api/sync/backup` (outbound TCP connections to a supplied host/port) and `POST /api/dives/import` (file upload) should never be exposed unauthenticated to the public internet.
+
+## Disclaimer
+
+This is an unofficial, independent open-source project and is not affiliated with, endorsed by, or sponsored by Pelagic Pressure Systems, Oceanic, or Huish Outdoors. DiverLog+ and Oceanic are trademarks of their respective owners.
+
 ## License
 
 MIT — see [LICENSE](LICENSE).
